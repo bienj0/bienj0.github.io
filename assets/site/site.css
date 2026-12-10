@@ -84,6 +84,7 @@ a.soon-btn:hover { filter: brightness(1.08); }
 .seen a { font-size: 1.55rem; font-weight: 700; letter-spacing: -.02em; color: var(--ink); text-decoration: none; opacity: .8; transition: color .2s, opacity .2s; }
 .seen a:hover { opacity: 1; color: var(--accent); }
 .seen .rule { height: 1px; width: 48px; background: rgba(31, 27, 61, .15); }
+.seen .dot { width: 5px; height: 5px; border-radius: 50%; background: rgba(31, 27, 61, .25); }
 
 /* ---------- features ---------- */
 .feat { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; padding: 64px 0; border-top: 1px solid rgba(255, 255, 255, .8); }
@@ -147,7 +148,10 @@ footer { text-align: center; padding: 32px 20px 48px; color: var(--muted); font-
   .hero { padding: 40px 0 16px; text-align: center; }
   .hero .soon-btn, .hero .store { justify-content: center; }
   .seen { padding: 8px 0 24px; }
-  .seen .rule { width: 28px; }
+  .seen { column-gap: 14px; }
+  .seen .rule { display: none; }
+  .seen .lbl { flex-basis: 100%; text-align: center; }
+  .seen a { font-size: 1.35rem; }
   .feat { padding: 44px 0; }
   .feat.rev .ftext { order: 0; }
   .ftext h2 { font-size: 2rem; }
